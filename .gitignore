@@ -17,3 +17,6 @@ instance/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Teacher notes and drafts
+teacher-notes/
